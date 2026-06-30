@@ -1,0 +1,21 @@
+# PUBLIC REPO — never commit data, outputs, or secrets.
+
+# Source data & reconciled outputs (contain real names/amounts)
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*_Reconciled.*
+*Divvy*.xlsx
+
+# Secrets / local config
+.env
+.env.*
+*.local
+secrets.json
+.claude/settings.local.json
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*~
